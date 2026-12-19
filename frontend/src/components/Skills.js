@@ -25,10 +25,11 @@ const Skills = () => {
       skills: [
         'AI Agents & Multi-Agent QA',
         'Model Context Protocol (MCP)',
-        'Cursor IDE Workflows',
+        'RAG & Hybrid Retrieval (BM25 / ChromaDB)',
+        'Cross-Encoder Reranking',
+        'Cursor IDE & Anti Gravity',
         'Appium MCP Integration',
-        'Claude AI & LLM Prompting',
-        'RAG Testing & Evaluation',
+        'Claude AI & LLM Prompt Engineering',
         'Self-Healing Test Frameworks',
         'AI-Assisted Test Case Generation',
         'Antigravity'
@@ -53,16 +54,18 @@ const Skills = () => {
       ]
     },
     {
-      title: 'Programming Languages',
-      subtitle: 'Core Engineering & Scripting',
+      title: 'Languages & Full-Stack',
+      subtitle: 'Core Engineering, APIs & Analytics Apps',
       icon: <Code2 className="h-6 w-6 text-blue-500 dark:text-blue-400" />,
       color: 'border-blue-500/30',
       badgeClass: 'bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300 border-blue-200 dark:border-blue-800/60',
       skills: [
         'Java (Enterprise Test Architecture)',
-        'Python (Data, Automation & Scripting)',
+        'Python (Automation, RAG & APIs)',
+        'FastAPI & Pydantic',
+        'React + Vite',
+        'SQL / SQLite',
         'Bash / Shell Scripting',
-        'SQL & JSON Schemas',
         'JavaScript / TypeScript (Playwright)'
       ]
     },
@@ -93,8 +96,8 @@ const Skills = () => {
         'Cold & Hot App Start Latency',
         'Janky Frames & FPS Profiling',
         'CleverTap API Telemetry (Sentry)',
+        'Jira-Integrated Analytics (Netwatch)',
         'JMeter Load & Stress Testing',
-        'UX Transition Benchmarking (Prism)',
         'Memory Leaks & CPU Tracing'
       ]
     },
@@ -106,12 +109,12 @@ const Skills = () => {
       badgeClass: 'bg-purple-50 dark:bg-purple-950/60 text-purple-700 dark:text-purple-300 border-purple-200 dark:border-purple-800/60',
       skills: [
         'Team Leadership (Scaled up to 25 Engineers)',
+        'QA Roadmaps & Release Sign-Off',
         'Shift-Left Quality Culture',
-        'Defect Leakage Reduction Strategies',
+        'Defect Leakage KPIs & Governance',
+        'Vendor Management (LambdaTest, BrowserStack, TestRail, TeamLease)',
         '6-Hour Continuous Release Engineering',
-        'Sprint QA Planning & Jira Metric ETL',
-        'Hiring & Career Development Mentorship',
-        'Cross-Functional Stakeholder Alignment'
+        'Sprint QA Planning & Automated Slack Reporting'
       ]
     }
   ];

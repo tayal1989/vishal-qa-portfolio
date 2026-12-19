@@ -25,17 +25,21 @@ const Experience = () => {
       summary:
         'Leading quality engineering and driving AI-first, agent-driven QA transformations across Android, iOS, and backend systems.',
       achievements: [
-        'Achieved 95%+ frontend client automation coverage using Appium + Java + TestNG + Jenkins for Android and iOS apps; own and maintain the full Jenkins CI/CD pipeline end-to-end.',
-        'Delivered Optics - end-to-end visual automation using Java, AI-assisted scripting, and image comparison libraries, identifying critical UI bugs invisible to functional test suites.',
-        'Built Pulse - QA reporting tool auto-publishing daily EOD status to Slack by pulling live Jira data, eliminating manual status updates entirely.',
-        'Built Apex - ADB profiling tool measuring cold/hot start time, janky frames, and CPU usage across devices, benchmarking MobiKwik technical performance against competitor apps.',
-        'Built Sentry - production monitoring tool that executes CleverTap APIs via REST Assured to validate business-critical reporting pivots every hour against configurable thresholds to stakeholder Slack channels.',
-        'Built Prism - structured UX benchmarking framework evaluating MobiKwik’s P0 flows against competitor apps across page transition times, tap counts per flow, and UX disruptions.',
-        'Architecting agentic testing pipelines using AI Agents and MCP (Model Context Protocol) to auto-generate and evolve test cases as codebase changes, slashing regression maintenance overhead.'
+        'Own quality and release readiness for Android and iOS apps. Built Catalyst (Appium + Java + TestNG) to 95%+ frontend automation coverage and own its Jenkins CI/CD pipeline end-to-end.',
+        'Delivered Optics - visual automation layer using Java, AI-assisted scripting, and image comparison that catches UI bugs functional test suites miss.',
+        'Architected and built Kwiktest (AI QA Copilot) - unifies product Q&A, Jira-ticket test artefact generation, and automated release communications over a commit-pinned knowledge base using two-stage hybrid RAG (BM25/ChromaDB + cross-encoder reranking), live Jira, Confluence, GitHub PR diffs, and code search. Deterministic batch factory produces CSV/XLSX test suites, mind maps, impact analysis, and FFmpeg-powered release mailers (React + Vite, FastAPI, Pydantic, SQLite).',
+        'Built Netwatch (QA Analytics) - single-dashboard platform (FastAPI, React + Vite, SQL) showing bugs raised per QA across Android, iOS, backend, and web from Jira, valid vs invalid bugs, bugs per 1K lines of code and per commit, releases and tasks handled, daily/weekly/monthly drill-downs, and automation run history (cases run, pass/fail, suite time).',
+        'Built Pulse & Sentry - Pulse auto-publishes daily EOD QA status to Slack from live Jira data; Sentry runs hourly CleverTap API checks (REST Assured) on business-critical reporting pivots against configurable thresholds and alerts stakeholder Slack channels.',
+        'Built Apex - ADB profiling tool measuring cold/hot start time, janky frames, and CPU usage across devices, benchmarking MobiKwik against competitor apps.',
+        'Architecting agentic testing pipelines using AI Agents and MCP (Model Context Protocol) to generate and evolve test cases as the codebase changes, reducing regression maintenance overhead.'
       ],
       skills: [
-        'AI Agents',
+        'AI Agents & RAG',
         'MCP (Model Context Protocol)',
+        'FastAPI & Pydantic',
+        'React + Vite',
+        'SQL / SQLite',
+        'BM25 / ChromaDB',
         'Cursor IDE',
         'Appium',
         'Java',
@@ -58,6 +62,7 @@ const Experience = () => {
       achievements: [
         'Built and led the QA function from scratch, growing the team to 25 high-performing engineers with 90%+ automation coverage.',
         'Designed and shipped a self-healing automation framework (Java + Selenium + Appium + REST Assured), powering continuous 6-hour release cycles.',
+        'Vendor Management: Served as Zupee’s spokesperson for QA tooling and staffing vendors — LambdaTest and BrowserStack (device farms), TestRail (test repository), and TeamLease (contract staffing). Negotiated team licences, automation/web thread limits, screenshot quotas with LambdaTest, and commercials for TestRail and TeamLease.',
         'Pioneered AI/ML testing across the org - tested prompt-based AI features, AI-assisted QA systems, and applied RAG for testing framework prototyping.',
         'Implemented performance testing reducing API response time by 30%; enforced strict CI/CD quality gates via Jenkins and SonarQube.',
         'Reduced defect leakage by 40% through robust shift-left quality practices and automated regression suites.',
@@ -65,6 +70,7 @@ const Experience = () => {
       ],
       skills: [
         'QA Leadership (Team of 25)',
+        'Vendor Management',
         'Self-Healing Frameworks',
         'Java',
         'Selenium',

@@ -30,7 +30,7 @@ const Hero = () => {
       icon: <Award className="w-5 h-5 text-blue-500" />
     },
     {
-      value: '98%+',
+      value: '95%+',
       label: 'FE Automation Coverage',
       subtext: 'Client apps at MobiKwik',
       icon: <Zap className="w-5 h-5 text-amber-500" />

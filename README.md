@@ -59,13 +59,14 @@ npm run build
 ## 💼 Featured Highlights & Sections
 
 1. **Proprietary Tools & Frameworks**:
+   - **Catalyst (MobiKwik Client Automation)**: 95%+ Android & iOS frontend automation suite (Appium + Java + TestNG + Jenkins).
    - **Optics**: AI-assisted end-to-end visual automation and image comparison diff engine.
+   - **Kwiktest**: Internal AI QA copilot with two-stage hybrid RAG (BM25/ChromaDB + cross-encoder reranking), Jira/Confluence/GitHub PR diffs, and deterministic batch artefact factory (React + Vite, FastAPI, Pydantic, SQLite, FFmpeg).
+   - **Netwatch**: Unified QA analytics dashboard tracking cross-platform Jira defects, valid vs invalid bugs, bugs/1K LOC & per commit, and automation run history (FastAPI, React + Vite, SQL).
    - **Pulse**: Automated daily QA operations tool auto-publishing EOD sprint status to Slack from live Jira APIs.
    - **Apex**: Deep Android ADB device profiling suite benchmarking cold/hot starts, janky frames, and CPU against competitors.
    - **Sentry**: Production monitoring tool executing CleverTap APIs via REST Assured every hour against configurable thresholds.
-   - **Prism**: Structured UX benchmarking framework evaluating P0 user flows (recharges, UPI, wallet) against competitor apps.
    - **Agentic Testing & MCP**: Next-generation autonomous test pipelines using Claude AI Agents, Cursor IDE, and Model Context Protocol (MCP).
-   - **MobiKwik Client Automation**: 95%+ client automation suite (Appium + Java + TestNG + Jenkins).
    - **Zupee App Release Engine**: Self-healing framework powering 6-hour continuous release cycles.
 
 2. **Professional Timeline**:

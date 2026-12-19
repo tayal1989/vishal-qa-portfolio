@@ -7,7 +7,6 @@ import {
   BellRing,
   Activity,
   ShieldAlert,
-  Compass,
   Bot,
   Smartphone,
   RefreshCw,
@@ -27,14 +26,14 @@ const ToolsAndFrameworks = () => {
   const tools = [
     {
       id: 'mobikwik-mobile',
-      name: 'MobiKwik Client Automation',
+      name: 'Catalyst — Client Automation',
       company: 'One MobiKwik Systems',
       category: 'mobile',
       categoryLabel: 'Mobile Framework',
       tagline: '95%+ Mobile Client Automation (Android & iOS)',
       description:
-        'Architected and scaled client automation infrastructure for Android and iOS apps using Appium, Java, and TestNG. Own and maintain the full Jenkins CI/CD pipeline end-to-end powering automated regressions and pull-request build gates.',
-      icon: <Smartphone className="h-6 w-6 text-cyan-400" />,
+        'Architected and scaled Catalyst, the client automation infrastructure for Android and iOS apps using Appium, Java, and TestNG. Own and maintain the full Jenkins CI/CD pipeline end-to-end powering automated regressions and pull-request build gates.',
+      icon: <Smartphone className="h-6 w-6 text-cyan-500 dark:text-cyan-400" />,
       color: 'from-cyan-500/20 to-blue-500/20 border-cyan-500/30',
       badgeColor: 'bg-cyan-50 dark:bg-cyan-950/70 text-cyan-700 dark:text-cyan-300 border-cyan-200 dark:border-cyan-700/60',
       tech: ['Appium', 'Java', 'TestNG', 'Jenkins CI/CD', 'Maven', 'Android & iOS'],
@@ -53,8 +52,8 @@ const ToolsAndFrameworks = () => {
       categoryLabel: 'Visual AI Automation',
       tagline: 'End-to-End AI-Assisted Visual Regression Suite',
       description:
-        'Engineered an enterprise visual automation framework utilizing Java, AI-assisted scripting, and image comparison diff engines. Accurately detects pixel-level UI regressions, banner clipping, and layout deformities across diverse screen resolutions that functional suites miss.',
-      icon: <Eye className="h-6 w-6 text-cyan-400" />,
+        'Engineered an enterprise visual automation layer utilizing Java, AI-assisted scripting, and image comparison diff engines. Accurately detects pixel-level UI regressions, banner clipping, and layout deformities across diverse screen resolutions that functional suites miss.',
+      icon: <Eye className="h-6 w-6 text-cyan-500 dark:text-cyan-400" />,
       color: 'from-cyan-500/20 to-blue-500/20 border-cyan-500/30',
       badgeColor: 'bg-cyan-50 dark:bg-cyan-950/70 text-cyan-700 dark:text-cyan-300 border-cyan-200 dark:border-cyan-700/60',
       tech: ['Java', 'AI-Assisted Scripting', 'Image Diffing Libraries', 'Appium', 'Jenkins CI/CD'],
@@ -64,6 +63,46 @@ const ToolsAndFrameworks = () => {
         'Directly integrated into CI/CD build gates to block visually broken builds'
       ],
       impact: 'Prevented critical UI regressions on high-traffic fintech transaction screens.'
+    },
+    {
+      id: 'kwiktest',
+      name: 'Kwiktest',
+      company: 'One MobiKwik Systems',
+      category: 'ai-agentic',
+      categoryLabel: 'AI QA Copilot',
+      tagline: 'Hybrid RAG QA Copilot & Automated Release Factory',
+      description:
+        'Architected and built an internal QA copilot unifying product Q&A, Jira-ticket test artefact generation, and automated release communications over a commit-pinned knowledge base. Combines a two-stage hybrid RAG pipeline with live Jira, Confluence, and GitHub PR diffs for grounded answers.',
+      icon: <Sparkles className="h-6 w-6 text-violet-500 dark:text-violet-400" />,
+      color: 'from-violet-500/20 to-fuchsia-500/20 border-violet-500/30',
+      badgeColor: 'bg-violet-50 dark:bg-violet-950/70 text-violet-700 dark:text-violet-300 border-violet-200 dark:border-violet-700/60',
+      tech: ['React + Vite', 'FastAPI', 'Pydantic', 'SQLite', 'BM25 / ChromaDB', 'Cross-Encoder RAG', 'FFmpeg'],
+      highlights: [
+        'Two-stage hybrid RAG (BM25/ChromaDB retrieval + cross-encoder reranking) with diagrams & screenshots',
+        'Live Jira, Confluence, GitHub PR diff integration, and code search over a commit-pinned knowledge base',
+        'Deterministic batch factory generating CSV/XLSX test suites, mind maps, impact analysis & FFmpeg release mailers'
+      ],
+      impact: 'Significantly reduced manual QA documentation and release sign-off effort.'
+    },
+    {
+      id: 'netwatch',
+      name: 'Netwatch',
+      company: 'One MobiKwik Systems',
+      category: 'analytics',
+      categoryLabel: 'QA Analytics Platform',
+      tagline: 'Unified Jira Defect Intelligence & Automation Telemetry Dashboard',
+      description:
+        'Built a single-dashboard QA analytics platform tracking bugs raised per QA across Android, iOS, backend, and web directly from Jira. Correlates valid vs invalid bugs, bugs per 1K lines of code and per commit, releases and tasks handled, and full automation run history.',
+      icon: <BarChart3 className="h-6 w-6 text-teal-500 dark:text-teal-400" />,
+      color: 'from-teal-500/20 to-emerald-500/20 border-teal-500/30',
+      badgeColor: 'bg-teal-50 dark:bg-teal-950/70 text-teal-700 dark:text-teal-300 border-teal-200 dark:border-teal-700/60',
+      tech: ['FastAPI', 'React + Vite', 'SQL', 'Jira REST API', 'Quality Analytics'],
+      highlights: [
+        'Cross-platform Jira metrics covering Android, iOS, backend, and web with valid vs invalid defect tracking',
+        'Code-quality KPIs including bugs per 1K LOC, bugs per commit, releases, and tasks handled per QA',
+        'Daily, weekly, and monthly drill-downs alongside automation run history (cases run, pass/fail, suite time)'
+      ],
+      impact: 'Centralized release quality visibility and defect leakage KPIs into a single platform.'
     },
     {
       id: 'agentic-mcp',
@@ -146,26 +185,6 @@ const ToolsAndFrameworks = () => {
       impact: 'Guarantees reliable production telemetry and immediate response to data anomalies.'
     },
     {
-      id: 'prism',
-      name: 'Prism',
-      company: 'One MobiKwik Systems',
-      category: 'performance',
-      categoryLabel: 'UX Benchmarking',
-      tagline: 'P0 Core Journey UX Benchmarking Framework',
-      description:
-        'Designed a structured UX evaluation framework benchmarking MobiKwik’s P0 flows (recharges, bill pay, UPI, wallet) against competitor applications. Measures page transition times, tap counts per flow, UX disruptions, and end-to-end user friction quality.',
-      icon: <Compass className="h-6 w-6 text-purple-400" />,
-      color: 'from-purple-500/20 to-indigo-500/20 border-purple-500/30',
-      badgeColor: 'bg-purple-50 dark:bg-purple-950/70 text-purple-700 dark:text-purple-300 border-purple-200 dark:border-purple-700/60',
-      tech: ['UX Friction Scoring', 'Journey Matrix', 'Frame Transition Analysis', 'P0 Flow Analytics'],
-      highlights: [
-        'Quantifies friction metrics across recharge, payments, and checkout flows',
-        'Evaluates page transition times and interaction steps against competitor standards',
-        'Bridges quality engineering and product design with data-driven UX metrics'
-      ],
-      impact: 'Empowered product managers with quantifiable friction metrics to refine user journeys.'
-    },
-    {
       id: 'zupee-engine',
       name: 'Zupee Self-Healing Release Engine',
       company: 'Cashgrail Pvt. Ltd. (Zupee)',
@@ -191,9 +210,10 @@ const ToolsAndFrameworks = () => {
     { id: 'all', label: 'All Frameworks & Tools' },
     { id: 'mobile', label: 'Mobile & CI/CD' },
     { id: 'visual-ai', label: 'Visual AI (Optics)' },
-    { id: 'ai-agentic', label: 'Agentic AI & MCP' },
+    { id: 'ai-agentic', label: 'AI Copilot & MCP (Kwiktest)' },
+    { id: 'analytics', label: 'QA Analytics (Netwatch)' },
     { id: 'operations', label: 'QA Ops & Gates (Pulse / Sentry)' },
-    { id: 'performance', label: 'Performance & UX (Apex / Prism)' }
+    { id: 'performance', label: 'Performance (Apex)' }
   ];
 
   const filteredTools =
@@ -216,7 +236,7 @@ const ToolsAndFrameworks = () => {
           <div className="w-20 h-1 bg-gradient-to-r from-blue-500 to-cyan-400 mx-auto rounded-full"></div>
           <p className="text-base sm:text-lg text-slate-600 dark:text-slate-400 max-w-2xl mx-auto">
             Proprietary solutions architected at <span className="text-slate-900 dark:text-white font-medium">One MobiKwik Systems</span> and{' '}
-            <span className="text-slate-900 dark:text-white font-medium">Zupee</span> to solve client automation, deep visual regression, production telemetry, and autonomous test generation challenges.
+            <span className="text-slate-900 dark:text-white font-medium">Zupee</span> to solve client automation, RAG-based AI QA copilot, QA analytics, visual regression, and production telemetry challenges.
           </p>
         </div>
 

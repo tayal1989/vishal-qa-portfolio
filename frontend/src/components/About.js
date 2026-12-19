@@ -43,11 +43,14 @@ const About = () => {
             </p>
 
             <p>
-              At MobiKwik, I have created multiple proprietary tools including <strong className="text-slate-900 dark:text-white">Optics</strong> (AI-assisted visual regression),{' '}
+              At MobiKwik, I own Android and iOS release quality and stay hands-on, building AI-assisted and full-stack tooling including{' '}
+              <strong className="text-slate-900 dark:text-white">Catalyst</strong> (95%+ frontend automation & Jenkins CI/CD),{' '}
+              <strong className="text-slate-900 dark:text-white">Kwiktest</strong> (hybrid RAG-based AI QA copilot & release factory),{' '}
+              <strong className="text-slate-900 dark:text-white">Netwatch</strong> (unified Jira QA analytics & automation dashboard),{' '}
+              <strong className="text-slate-900 dark:text-white">Optics</strong> (visual automation layer),{' '}
               <strong className="text-slate-900 dark:text-white">Pulse</strong> (automated daily Jira-to-Slack EOD reporting),{' '}
-              <strong className="text-slate-900 dark:text-white">Apex</strong> (deep Android ADB device profiling benchmarking cold/hot starts vs competitors),{' '}
-              <strong className="text-slate-900 dark:text-white">Sentry</strong> (hourly CleverTap telemetry & production quality gates), and{' '}
-              <strong className="text-slate-900 dark:text-white">Prism</strong> (structured UX benchmarking framework evaluating P0 user flows).
+              <strong className="text-slate-900 dark:text-white">Sentry</strong> (hourly CleverTap API telemetry & alerts), and{' '}
+              <strong className="text-slate-900 dark:text-white">Apex</strong> (ADB device profiling benchmarking cold/hot starts vs competitors).
             </p>
 
             <p>
